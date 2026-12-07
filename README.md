@@ -2,7 +2,7 @@
 
 **Investigación con datos oficiales de México. Cada cifra, con su fuente.**
 
-DataClara localiza, verifica y analiza información de fuentes oficiales (INEGI, IMSS, Banxico, Secretaría de Salud, AFAC, CONAPO, INAH y otras dependencias) para identificar hallazgos de interés público. No opinamos ni hacemos interpretaciones políticas: documentamos lo que dicen los datos y señalamos lo que no permiten afirmar.
+DataClara localiza, verifica y analiza información de fuentes oficiales (INEGI, IMSS, Banxico, Secretaría de Salud, AFAC, CONAPO, INAH y otras dependencias) para identificar hallazgos de interés público. No opinamos ni hacemos interpretaciones políticas: documentamos lo que dicen los datos y explicamos también qué no se puede concluir con ellos.
 
 Responsable: Alejandro Santos Aranda · León, Guanajuato, México.
 
