@@ -45,3 +45,4 @@ Usamos IA como herramienta para buscar documentos, procesar datos oficiales, ord
 - Correo: dataclaracliente@gmail.com
 - Notas completas: [dataclara.substack.com](https://dataclara.substack.com/?utm_source=github)
 - LinkedIn: [DataClara](https://www.linkedin.com/company/dataclaramx) · [Alejandro Santos Aranda](https://www.linkedin.com/in/alejandro-santos-aranda-975262387/)
+- Catálogo de investigaciones (PDF): [Catálogo DataClara, diciembre de 2026](Catalogo-DataClara-dic-2026.pdf)
