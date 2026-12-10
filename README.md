@@ -29,6 +29,7 @@ En estos repositorios están los datos, los programas y las verificaciones para 
 
 | Fecha | Sección | Nota | Fuente principal |
 |---|---|---|---|
+| 10-dic-2026 | Economía | [La vivienda típica en León vale más de 9 años de sueldo íntegro](https://dataclara.substack.com/p/la-vivienda-tipica-en-leon-vale-mas?utm_source=github) | SHF, INEGI (ENOE) |
 | 7-dic-2026 | Economía | [Por primera vez desde 2006, Querétaro tuvo meses con más pasajeros internacionales que el Aeropuerto del Bajío](https://dataclara.substack.com/p/por-primera-vez-desde-2006-queretaro?utm_source=github) | AFAC |
 | 1-dic-2026 | Empleo | [Aguinaldo: en la ciudad de León, 2 de cada 10 trabajadores con patrón dicen que no lo reciben](https://dataclara.substack.com/p/aguinaldo-en-la-ciudad-de-leon-2?utm_source=github) | INEGI, ENOE |
 | 26-nov-2026 | Lo que nos preguntan | [¿Encontraste un tesoro? ¿De quién es?](https://dataclara.substack.com/p/encontraste-un-tesoro-de-quien-es?utm_source=github) | Ley Federal sobre Monumentos; Códigos Civiles federal y de Guanajuato |
