@@ -29,6 +29,7 @@ En estos repositorios están los datos, los programas y las verificaciones para 
 
 | Fecha | Sección | Nota | Fuente principal |
 |---|---|---|---|
+| 15-dic-2026 | Economía | [Remesas de Guanajuato: de enero a septiembre llegaron más dólares, pero alcanzaron para menos](https://dataclara.substack.com/p/remesas-de-guanajuato-de-enero-a?utm_source=github) | Banco de México, INEGI (INPC) |
 | 10-dic-2026 | Economía | [La vivienda típica en León vale más de 9 años de sueldo íntegro](https://dataclara.substack.com/p/la-vivienda-tipica-en-leon-vale-mas?utm_source=github) | SHF, INEGI (ENOE) |
 | 7-dic-2026 | Economía | [Por primera vez desde 2006, Querétaro tuvo meses con más pasajeros internacionales que el Aeropuerto del Bajío](https://dataclara.substack.com/p/por-primera-vez-desde-2006-queretaro?utm_source=github) | AFAC |
 | 1-dic-2026 | Empleo | [Aguinaldo: en la ciudad de León, 2 de cada 10 trabajadores con patrón dicen que no lo reciben](https://dataclara.substack.com/p/aguinaldo-en-la-ciudad-de-leon-2?utm_source=github) | INEGI, ENOE |
